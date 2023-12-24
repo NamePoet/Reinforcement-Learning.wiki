@@ -1,0 +1,60 @@
+Welcome to the Reinforcement-Learning wiki!
+# 12.14
+
+昨日遗留事项进展：无
+
+今日事项进展：强化学习理论课学习，学习了State-action value function(Q function)定义，通过Mars rover example的案例，并修改参数，了解了Q关于state和action的变化，进而影响policy的决策。安装NVIDIA驱动以及CUDA Toolkit
+
+今日所遇问题：无
+
+明日安排：学习Bellman Equation，random stochastic environment的理论和应用
+
+
+
+# 12.15
+
+昨日遗留事项进展：无
+
+今日事项进展：强化学习理论课学习——学习、熟记、推演、验算*Bellman Equation*在一般情况和Stochastic情况下的区别。了解Total return(Q(s, a)) 由两部分组成，分别是“*reward that you get right away*”和“*gamma times the return you get starting from the next S prime*”；Linux系统NVIDIA驱动安装
+
+今日所遇问题：无
+
+明日安排：Continuous State Spaces章节学习，机器学习基础课学习，Mujoco Linux系统安装
+
+
+
+# 12.18
+
+昨日遗留事项进展：无
+
+今日事项进展：强化学习理论课学习——DQN算法，通过Lunar Lander例子，从每一步的x和y的推演，从随机数构建出对Q的估计，再不断更新迭代Q，使Q逼近真实值，这便是DQN的原理。结合了深度学习和神经网络来推导出Q函数。（Deep Q-network）
+
+今日所遇问题：无
+
+明日安排：学习DQN算法的改进点
+
+
+
+# 12.19
+
+昨日遗留事项：无
+
+今日事项进展：强化学习DQN算法的改进策略学习：Epsilon-greedy Policy，通过"Exploration"的探索，逐步降低Epsilon的值，使得每一次对Q的估计更加接近真实值，即使每一次的学习降低随机到Bad idea的概率，从而提高整体的学习成功率。通过与监督学习的比较，可以得出强化学习的参数的选取要苛刻的多，因为参数的选择如有偏差，可能会导致训练量相差成百上千倍。
+
+另：在Ubuntu系统成功安装了NVIDIA驱动，Cuda Toolkit以及Mujoco-Py环境。
+
+明日安排：复现DQN算法的Demo，安装Mujoco的Gym开发环境。
+
+
+
+
+
+# 12.20
+
+昨日遗留事项：无
+
+今日事项进展：Github仓库建立：Reinforcement-Learning，开始从0构建代码。完成了Q function的代码整体框架。写了部分函数的实现。https://github.com/NamePoet/Reinforcement-Learning
+
+今日所遇问题：暂时还不能复现DQN的代码，环境还没在Linux搭好，Linux系统暂时还没有tensorflow、gym、keras，会尽早配置好环境，今天只能在windows上阅读别人的DQN代码以及写一些numpy相关代码。（PS：深度学习还没有系统学习过，如果要尽快构建代码，只能先搭环境跑别人的代码。跑熟练了，才能自己构建。这个方面会在休息日尽快补足进度，暂时还没法急于求成。）
+
+明日安排：在Linux装Gym、tensorflow，再完成一部分Q function的函数实现。把Mini-Patch and soft update方法优化DQN的原理再补足一下。（最近感冒生病了，身体先休息好后，会加快学习的速度）
