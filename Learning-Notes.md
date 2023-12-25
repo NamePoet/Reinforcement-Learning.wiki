@@ -58,3 +58,19 @@ Welcome to the Reinforcement-Learning wiki!
 今日所遇问题：暂时还不能复现DQN的代码，环境还没在Linux搭好，Linux系统暂时还没有tensorflow、gym、keras，会尽早配置好环境，今天只能在windows上阅读别人的DQN代码以及写一些numpy相关代码。（PS：深度学习还没有系统学习过，如果要尽快构建代码，只能先搭环境跑别人的代码。跑熟练了，才能自己构建。这个方面会在休息日尽快补足进度，暂时还没法急于求成。）
 
 明日安排：在Linux装Gym、tensorflow，再完成一部分Q function的函数实现。把Mini-Patch and soft update方法优化DQN的原理再补足一下。（最近感冒生病了，身体先休息好后，会加快学习的速度）
+
+
+# 12.25
+
+昨日遗留事项：无
+
+今日事项进展：建立Wiki日志，每日同步更新进度。成功安装torch1.12.1+cu113 ,  成功安装gym 0.23.0 ，并完成CartPole-v1环境搭建，成功运行测试代码。
+运行结果如图：![run_gym.png](https://s2.loli.net/2023/12/25/OfKD9YZVHCvucwB.png) 复习Continuous State Spaces项目的Mini-Batch and soft update算法改进
+
+今日所遇问题：无
+
+明日安排：安装cudNN环境，奖励函数、多臂老虎机代码构建，了解上手pytorch代码
+
+
+
+
