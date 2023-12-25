@@ -59,11 +59,3 @@
 明日安排：在Linux装Gym、tensorflow，再完成一部分Q function的函数实现。把Mini-Patch and soft update方法优化DQN的原理再补足一下。（最近感冒生病了，身体先休息好后，会加快学习的速度）
 
 
-# 12.25
-
-昨日遗留事项：无
-
-今日事项进展：建立Wiki日志，每日同步更新进度。成功安装torch1.12.1+cu113 ,  成功安装gym 0.23.0 ，并完成CartPole-v1环境搭建，成功运行测试代码。
-运行结果如图：![run_gym.png](https://s2.loli.net/2023/12/25/OfKD9YZVHCvucwB.png)
-
-今日所遇问题：
