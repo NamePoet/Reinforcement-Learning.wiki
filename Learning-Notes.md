@@ -72,7 +72,7 @@ Welcome to the Reinforcement-Learning wiki!
 明日安排：安装cudNN环境，奖励函数、多臂老虎机代码构建，了解上手pytorch代码
 
 
-#12.26
+# 12.26
 
 昨日遗留事项：无
 
