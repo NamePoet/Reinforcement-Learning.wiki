@@ -72,5 +72,15 @@ Welcome to the Reinforcement-Learning wiki!
 明日安排：安装cudNN环境，奖励函数、多臂老虎机代码构建，了解上手pytorch代码
 
 
+#12.26
+
+昨日遗留事项：无
+
+今日事项进展：多臂老虎机代码开始构建，往仓库提交了Epsilon_greedy_policy.py、get_best_action.py、get_reward.py代码。加深"exploration"和"exploitation"的概念，巩固提升强化学习建模能力
+
+今日所遇问题：无
+
+明日安排：cudNN环境代码运行GPU加速测试，继续构建多臂老虎机代码，学习pytorch模型训练方法。
+
 
 
