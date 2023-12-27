@@ -84,3 +84,14 @@ Welcome to the Reinforcement-Learning wiki!
 
 
 
+# 12.27
+
+昨日遗留事项：无
+
+今日事项进展：仓库新建CartPole项目，目的实现尽可能长时间的控制杆子在小车上屹立不倒。经过研究发现，需要借助于Q-learning来构建一个简易的神经网络来训练迭代Q函数，帮助小车逐渐做出更好的决策。今日提交了Q network类、智能体初始化以及select_action的代码。
+
+今日所遇问题：无
+
+明日安排：继续学习pytorch模型训练方法，逐步构建CartPole项目代码。
+
+
