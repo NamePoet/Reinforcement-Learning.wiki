@@ -92,6 +92,18 @@ Welcome to the Reinforcement-Learning wiki!
 
 今日所遇问题：无
 
+明日安排：继续学习pytorch相关工具，逐步构建CartPole项目代码。
+
+
+
+# 12.28
+
+昨日遗留事项：无
+
+今日事项进展：torch.Tensor张量学习，新增了更新Q函数的代码，将其打包到QLearningAgent类中。阅读"动态规划与蒙特卡洛"、“强化学习框架”的一些相关文档，补充一些基础知识。
+
+今日所遇问题：无
+
 明日安排：继续学习pytorch模型训练方法，逐步构建CartPole项目代码。
 
 
