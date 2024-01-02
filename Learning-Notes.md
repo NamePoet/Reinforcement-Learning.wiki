@@ -117,3 +117,15 @@ Welcome to the Reinforcement-Learning wiki!
 今日所遇问题：无
 
 下周安排：70%时间用于抓牢理论，30%时间构建代码，先把概念吃透，再根据参考书和文档将代码构建起来。
+
+
+
+# 1.2
+
+ 昨日遗留事项：无
+
+今日事项进展：学习理解Gym环境和智能体之间的接口，分别弄清env.step() 方法返回的next_state、reward、done和info的数据类型为Object、Float、Boolean、Dict，同时了解了Gym的6种环境空间支持：（Box、Discrete、Dict、MultiBinary、MultiDiscrete和Tuple）。继续学习、阅读智能体Q-Learning的构建方法，逐步培养自己的代码逻辑。
+
+今日所遇问题：无
+
+明日安排：把SoftMax选择策略的数学公式和伪代码过渡到Pytorch构建网络模型。
