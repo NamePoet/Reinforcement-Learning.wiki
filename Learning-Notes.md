@@ -196,5 +196,5 @@ Welcome to the Reinforcement-Learning wiki!
 
 今日所遇问题：无
 
-明日安排：
+明日安排：继续学习、领悟经验回放和目标网络的相关概念和原理用于优化DQN算法。
 
