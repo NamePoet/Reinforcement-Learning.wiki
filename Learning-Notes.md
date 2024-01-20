@@ -242,3 +242,41 @@ Welcome to the Reinforcement-Learning wiki!
 今日所遇问题：无
 
 明日安排：学习演员-评论家算法
+
+
+
+
+# 1.20
+ 昨日遗留事项：无
+
+今日事项进展：
+
+1. 学习了解了REINFORCE算法的局限性，  
+**高方差**：REINFORCE算法通常具有较高的方差，这意味着在不同的训练迭代中，同样的策略可能导致不同的更新。这种不稳定性使得算法更难以收敛，并且可能需要更长时间的训练；  
+**梯度估计的不准确性：** 策略梯度方法的一个关键问题是对策略梯度的估计通常具有较高的方差，导致不准确的梯度估计。这可能导致算法收敛缓慢，或者在训练过程中发生不稳定的情况；  
+**样本效率低：** REINFORCE通常需要大量的样本来进行训练，尤其是在面对高维度状态空间或动作空间时。这使得算法在现实世界的复杂环境中的应用受到限制，因为收集大量样本可能是昂贵和耗时的；  
+**延迟奖励的问题：** REINFORCE算法对于延迟奖励的处理较为困难。由于它是基于累积奖励的梯度更新，当延迟的奖励与当前决策之间存在较大的时间间隔时，算法可能难以有效地学习到正确的策略；  
+**不适用于部分可观测问题：** 当环境的状态不完全可观测时，即部分可观测问题，REINFORCE算法的性能可能受到影响。这是因为该算法使用整个轨迹的累积奖励，而部分可观测性可能导致对环境的完整信息缺失。  
+
+2.学习演员-评论家算法：  
+![actor-critic.png](https://s2.loli.net/2024/01/20/ZWfpgwJjtbTk9zY.png)  
+它结合了策略梯度方法（演员）和值函数方法（评论家）。演员负责学习策略，即在给定状态下选择动作的概率分布，而评论家负责估计这个策略的值函数，即衡量在某个状态下执行该策略的预期累积奖励。
+
+演员-评论家算法的基本思想是**通过演员更新策略，使其更好地适应环境，并通过评论家提供的值函数估计指导演员的学习过程。** 
+
+构建演员-评论家算法伪代码：  
+gamma = 0.9  
+for i in epochs:    
+    state = environment.get_state()  
+    value = critic(state)  
+    policy = actor(state)  
+    action = policy.sample()  
+    next_state, reward = environment.take_action()  
+    value_next = critic(next_state)  
+    advantage = reward + (gamma * value_next-value)  
+    loss = -1 * policy.logprob(action) * advantage  
+    minimize(loss)  
+
+今日所遇问题：无
+
+明日安排：将伪代码转为pytorch代码，结合到Cartpole项目中。
