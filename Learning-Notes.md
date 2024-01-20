@@ -265,6 +265,7 @@ Welcome to the Reinforcement-Learning wiki!
 演员-评论家算法的基本思想是**通过演员更新策略，使其更好地适应环境，并通过评论家提供的值函数估计指导演员的学习过程。** 
 
 构建演员-评论家算法伪代码：  
+```
 gamma = 0.9  
 for i in epochs:    
     state = environment.get_state()  
@@ -276,7 +277,7 @@ for i in epochs:
     advantage = reward + (gamma * value_next-value)  
     loss = -1 * policy.logprob(action) * advantage  
     minimize(loss)  
-
+```
 今日所遇问题：无
 
 明日安排：将伪代码转为pytorch代码，结合到Cartpole项目中。
