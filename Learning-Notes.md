@@ -591,7 +591,7 @@ MPC通常适用于具有动态系统模型的问题，并且需要在操作中�
 # 2.26
 昨日遗留事项：继续推进三维空间二连杆A点运动到B点的项目
 
-今日事项进展：研读Neural Network Dynamics for Model-Based Deep Reinforcement Learning with Model-Free Fine-Tuning (https://arxiv.org/abs/1708.02596) 这篇论文，了解DeepMPC的算法大概，同时在反复调试代码过程中发现矩阵Mat1和Mat2相乘维度出错的原因是检查出自己的XML模型建模有问题，不是DQN代码的问题。所以只能重新开始设计XML建模，目前进度是30%。然后发现在参考XML Reference官方文档时，参考的https://zhuanlan.zhihu.com/p/143983506专栏里的模型部分特征参数已经不再支持，所以目前在看官方文档，还有一段时间才能看完，目前在逐渐推进这个项目，打牢地基，再构建代码。
+今日事项进展：研读Neural Network Dynamics for Model-Based Deep Reinforcement Learning with Model-Free Fine-Tuning (https://arxiv.org/abs/1708.02596) 这篇论文，了解DeepMPC的算法大概，同时在反复调试代码过程中发现矩阵Mat1和Mat2相乘维度出错的原因是检查出自己的XML模型建模有问题，不是DQN代码的问题。所以只能重新开始设计XML建模，目前进度是30%。然后发现在参考XML Reference官方文档时，参考的 https://zhuanlan.zhihu.com/p/143983506 专栏里的模型部分特征参数已经不再支持，所以目前在看官方文档，还有一段时间才能看完，目前在逐渐推进这个项目，打牢地基，再构建代码。
 
 今日所遇问题：无
 
