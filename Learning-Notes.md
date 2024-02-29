@@ -598,3 +598,12 @@ MPC通常适用于具有动态系统模型的问题，并且需要在操作中�
 明日安排：先看完https://mujoco.readthedocs.io/en/stable/XMLreference.html    XML Reference相关，然后再看API Reference，以免直接套DQN代码模板时修复不了各种bug。
 
 
+
+# 2.29
+昨日遗留事项：XML API Reference网页学习，但官网示例难复现。不知道是否因为版本更新的原因有些同样的代码在本地就没法可视化。
+
+今日事项进展：把motion_planning_frame_planning.cpp, ros.org>MoveGroupInterface，zijijiedu.cpp都看了一遍，有代码的都看过添加了注释，ROS的C代码实现是将每一步动作都封装成函数来实现，也是调API的过程，以前在虚拟机装过ROS，但双系统的Linux机器还没装，需要的话再装一下我跑代码。
+
+今日所遇问题：目前在花时间把XML模型完成好，还需要一些时间，难点在于网上有关XML建模几乎是没有教程，或者有些教程API Arributes等组件属性是过时的，得磨官方文档才能出来。预计2周内完成建模。
+
+明日+周末安排：推进XML模型，还是打算尝试用DQN或者MPC强化学习方法来实现，但是得一步一步来，算法看过的模版不少了，我预测的难点可能在于结合模型会有困难，但算法本身其实不难理解。
